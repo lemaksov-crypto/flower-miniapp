@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #050505;
+  color: white;
+  font-family: monospace;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.scene {
+  text-align: center;
+  width: 100%;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 8px;
+  color: #ff263f;
+  text-shadow: 0 0 20px red;
+}
+
+.flower {
+  position: relative;
+  width: 280px;
+  height: 300px;
+  margin: 20px auto;
+  animation: float 4s ease-in-out infinite;
+  filter: drop-shadow(0 0 15px #ff001e);
+}
+
+.petals {
+  position: absolute;
+  width: 100%;
+  height: 230px;
+  top: 0;
+  left: 0;
+  animation: rotate 18s linear infinite;
+}
+
+.petal {
+  position: absolute;
+  width: 65px;
+  height: 125px;
+  left: 108px;
+  top: 0;
+  transform-origin: 50% 115px;
+  border-radius: 50% 50% 45% 45%;
+  background: linear-gradient(90deg,#390009,#ff1738,#870019);
+  box-shadow: inset 0 0 18px #ff5365, 0 0 15px #b00024;
+}
+
+.petal:nth-child(2) {transform:rotate(45deg);}
+.petal:nth-child(3) {transform:rotate(90deg);}
+.petal:nth-child(4) {transform:rotate(135deg);}
+.petal:nth-child(5) {transform:rotate(180deg);}
+.petal:nth-child(6) {transform:rotate(225deg);}
+.petal:nth-child(7) {transform:rotate(270deg);}
+.petal:nth-child(8) {transform:rotate(315deg);}
+
+.center {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  background: radial-gradient(circle,#fff,#ff1d40,#65000c);
+  border-radius: 50%;
+  top: 87px;
+  left: 112px;
+  box-shadow: 0 0 30px red;
+}
+
+.stem {
+  position: absolute;
+  width: 8px;
+  height: 120px;
+  background: linear-gradient(90deg,#063c20,#27a65a);
+  top: 185px;
+  left: 136px;
+  border-radius: 10px;
+}
+
+.leaf {
+  position: absolute;
+  width: 55px;
+  height: 25px;
+  background: #168c48;
+  border-radius: 100% 0 100% 0;
+  top: 235px;
+  left: 145px;
+  transform: rotate(-20deg);
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+p {
+  color: #777;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+</style>
+</head>
+<body>
+<div class="scene">
+  <h1>FOR YOU</h1>
+  <div class="flower">
+    <div class="petals">
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+    </div>
+    <div class="center"></div>
+    <div class="stem"></div>
+    <div class="leaf"></div>
+  </div>
+  <p>A LITTLE FLOWER FOR YOU</p>
+</div>
+</body>
+</html>
